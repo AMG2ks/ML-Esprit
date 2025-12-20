@@ -1,0 +1,12 @@
+artifacts/
+human\ vs\ ai\ text/
+*.joblib
+*.parquet
+*.csv
+
+
+# Virtual environment
+.venv/
+venv/
+env/
+ENV/

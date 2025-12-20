@@ -1,0 +1,127 @@
+# Test Cases for Human vs AI Text Detection Model
+# Format: One text per line
+# Expected results: Human examples should be classified as Human (label=0)
+#                   AI examples should be classified as AI (label=1)
+
+# ============================================================================
+# SHORT HUMAN TEXTS (should be Human)
+# ============================================================================
+All clear
+Thanks
+Hi there
+OK
+Sure thing
+No problem
+Got it
+Will do
+Sounds good
+Perfect
+
+# ============================================================================
+# ESL LEARNER MISTAKES - Phonetic Spelling (should be Human)
+# ============================================================================
+I am need help
+Can you plis send me file?
+Wat time is meeting?
+Tank you for help
+Sory for late response
+Tomorow I will come
+Evrything is ok
+Shur thing
+Souns good to me
+Perfekt
+
+# ============================================================================
+# ESL LEARNER MISTAKES - Missing Articles (should be Human)
+# ============================================================================
+Can you send me meeting notes?
+I need help with problem
+Can you schedule meeting for next week?
+I want to discuss project
+Can you check file I sent?
+I need information about task
+Can you review document?
+I have question about issue
+Can you help me with task?
+I need to talk about project
+
+# ============================================================================
+# ESL LEARNER MISTAKES - Wrong Verb Forms (should be Human)
+# ============================================================================
+I am need help with this
+I am want to schedule meeting
+I am been trying to fix this
+I am finish with task
+I am not understand this part
+I am need information
+I am want to discuss this
+I am been working on this
+I am not sure about this
+I am need your help
+
+# ============================================================================
+# ESL LEARNER MISTAKES - Direct Translation Patterns (should be Human)
+# ============================================================================
+Can you please to help me?
+I want that you send me file
+I need that you check this
+Can you please to schedule meeting?
+I want that you review this
+Can you please to send me link?
+I need that you help me
+Can you please to call me?
+I want that you explain this
+I need that you send me information
+
+# ============================================================================
+# ESL LEARNER MISTAKES - Formatting Issues (should be Human)
+# ============================================================================
+Hello,can you plis send me meeting notes?
+Hi there,can you plis reschedule appointment?
+Hey,can you plis check if report is ready?
+Hello,I hope message finds you well
+Hi,I was wondering if you are free this evening?
+
+# ============================================================================
+# LONG HUMAN TEXTS WITH MISTAKES (should be Human)
+# ============================================================================
+I spend weekend fixing leaky sink. After three trips to hardware store I finally got it right. It was really frustrating but I am glad it is done now.
+The stars dont compete with moon, they just shine. I think that is beautiful way to think about life, you know?
+I am not indecisive, I am just conducting very thorough vibe check. Sometimes you just need to feel things out before making decision.
+Hello, I was wondering if you can help me with this problem? I am trying to figure it out but no luck. It is been bugging me all day and I am not sure wat to do next.
+Hi there, can you plis take look at this when you get chance? I think something is off but I cant quite put my finger on it. Maybe you will see wat I am missing?
+
+# ============================================================================
+# PERFECT AI EXAMPLES (should be AI)
+# ============================================================================
+As an AI language model, I cannot browse the internet, but I can provide information based on my training data.
+Here is a concise plan to address your request: 1) Define clear objectives and success criteria. 2) Gather relevant data and resources. 3) Train baseline models and evaluate performance.
+In this work, we present a novel transformer-based approach for natural language processing that achieves state-of-the-art results on multiple benchmark datasets.
+To reproduce the experiment, first download the dataset from the repository. Then run the preprocessing script to prepare the data. Finally, execute the training script with the provided configuration file.
+In this paper, we propose a novel method for detecting AI-generated text using statistical features and machine learning techniques. Our approach achieves high accuracy on multiple evaluation metrics.
+
+# ============================================================================
+# PERFECT AI - Academic/Technical (should be AI)
+# ============================================================================
+In this work, we present a novel transformer-based approach for natural language processing.
+To reproduce the experiment, first download the dataset from the repository and run the preprocessing script.
+In this paper, we propose a novel method for detecting AI-generated text using statistical features.
+Here is a concise plan: 1) Define objectives 2) Gather data 3) Train baseline models 4) Evaluate and iterate.
+As an AI language model, I cannot browse the internet, but I can provide information based on my training data. I can help answer questions, provide explanations, and assist with various tasks.
+
+# ============================================================================
+# EDGE CASES - Formal Human (should be Human, but might be tricky)
+# ============================================================================
+BREAKING: Local council approves new bike lane proposal after months of debate.
+Your code failed because the DataFrame has duplicate indices. Try using drop_duplicates().
+I spent the weekend fixing a leaky sink. After three trips to the hardware store I finally got it right.
+The stars don't compete with the moon; they just shine.
+I'm not indecisive, I'm just conducting a very thorough vibe check.
+
+# ============================================================================
+# EDGE CASES - Creative/Poetic (could be either, depends on model)
+# ============================================================================
+There is a particular kind of silence that only exists in the moments before a season shifts—a heavy, expectant quiet that settles over the world like a velvet shroud.
+The sunset looked like a watercolor spill over the hills. No phones, just us and the cold air.
+She whispered the punchline and the whole table erupted. Best joke I've heard all year.
+
